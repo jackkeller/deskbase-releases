@@ -3,6 +3,15 @@
   <channel>
     <title>DeskBase</title>
     <item>
+      <title>DeskBase 0.1.3</title>
+      <pubDate>Fri, 11 Dec 2026 16:29:09 -0600</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>New Record (+ or ⌘N) opens a blank record in its own window, the same as editing one, instead of in the side panel. Once you create it, the window carries on as that record&#x27;s window</li></ul>]]></description>
+      <enclosure url="https://github.com/jackkeller/deskbase-releases/releases/download/v0.1.3/DeskBase-0.1.3.dmg" type="application/octet-stream" sparkle:edSignature="MHU+bzypz5mr41X7B4qwFCBRDCv7IqKEY4B1qDbaLoeEXzlG+jpgLKbJAIPRlpx8VQ0RJMYdjW8P3UE/JbWxAw==" length="5755480"/>
+    </item>
+    <item>
       <title>DeskBase 0.1.2</title>
       <pubDate>Fri, 11 Dec 2026 16:00:03 -0600</pubDate>
       <sparkle:version>10</sparkle:version>
