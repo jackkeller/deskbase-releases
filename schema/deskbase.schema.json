@@ -1,0 +1,153 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DeskBase project",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "version": {
+      "const": 1
+    },
+    "name": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "description": "The PocketBase server."
+    },
+    "auth": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "identity": {
+          "type": "string",
+          "description": "Admin email, or a $VAR."
+        },
+        "password": {
+          "type": "string",
+          "description": "A $VAR. Literal passwords work, but DeskBase will offer to remove them."
+        },
+        "envFile": {
+          "type": "string",
+          "description": "Where $VARs are read from, relative to this file. Default: .env"
+        }
+      }
+    },
+    "color": {
+      "enum": [
+        "red",
+        "orange",
+        "yellow",
+        "green",
+        "mint",
+        "teal",
+        "blue",
+        "indigo",
+        "purple",
+        "pink",
+        "brown",
+        "gray"
+      ],
+      "description": "Tints the project so sites are easy to tell apart."
+    },
+    "readOnly": {
+      "type": "boolean",
+      "description": "Block all writes."
+    },
+    "hidden": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Collections left out of the sidebar."
+    },
+    "collections": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string",
+            "description": "Field that names a record."
+          },
+          "columns": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Fields shown in the list."
+          },
+          "sort": {
+            "type": "string",
+            "description": "PocketBase sort, e.g. -updated."
+          },
+          "fields": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "widget": {
+                  "enum": [
+                    "text",
+                    "textarea",
+                    "markdown",
+                    "code"
+                  ],
+                  "description": "Which editor to use for a text field."
+                },
+                "rows": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "description": "Starting height, in lines."
+                },
+                "label": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "collection": {
+                  "type": "string",
+                  "description": "Child collection."
+                },
+                "field": {
+                  "type": "string",
+                  "description": "Relation field in the child that points at this record."
+                },
+                "label": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Field shown for each child."
+                }
+              },
+              "required": [
+                "collection",
+                "field"
+              ]
+            },
+            "description": "Child records edited inside the parent."
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "url"
+  ]
+}
