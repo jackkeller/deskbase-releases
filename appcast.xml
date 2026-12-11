@@ -3,6 +3,15 @@
   <channel>
     <title>DeskBase</title>
     <item>
+      <title>DeskBase 0.1.1</title>
+      <pubDate>Fri, 11 Dec 2026 15:47:55 -0600</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Long text fields now use the full width of the form. Before, text wrapped at about half the width, and a short field could cut off its last lines</li><li>Markdown and HTML fields have a formatting bar: heading, bold, italic, link, lists, quote and code. Pressing bold or italic again takes it off</li><li>Fields that contain Markdown get the Markdown editor and preview even when the config doesn&#x27;t say so</li><li>New Settings window (⌘,): choose a folder for your project configs, such as ~/.config/deskbase. Projects you create are saved there, and any config you drop in appears as a project</li><li>New Project Settings (⌥⌘,, or right-click a project): edit everything in a project&#x27;s config as a form, from its name and color to each collection&#x27;s columns, sort, field editors and related records</li></ul>]]></description>
+      <enclosure url="https://github.com/jackkeller/deskbase-releases/releases/download/v0.1.1/DeskBase-0.1.1.dmg" type="application/octet-stream" sparkle:edSignature="zRqKcfKbzptmDi7H/7/kqvkaOcBsKafO/I8TJoQqc6hdQ7BET6NP7Ex3yszoDVqljxQknIkyGyPPEF1yq3thAw==" length="5745479"/>
+    </item>
+    <item>
       <title>DeskBase 0.1.0</title>
       <pubDate>Fri, 11 Dec 2026 15:22:30 -0600</pubDate>
       <sparkle:version>7</sparkle:version>
